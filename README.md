@@ -1,6 +1,17 @@
-# flutter_api_assignment
+# Mobile Programming - Flutter API Assignment
 
-A new Flutter project.
+Mobile programming by using Flutter and fetched from the API sample (Perfumes API)
+
+## Project Description
+
+This is a Flutter application that fetches perfume data from an API and displays it in a beautiful interface. The app demonstrates API integration, state management, and navigation in Flutter.
+
+## Features
+
+- Fetches perfume data from external API
+- Displays perfume list with images and details
+- Detail screen for each perfume
+- Clean and responsive UI design
 
 ## Getting Started
 
@@ -14,3 +25,9 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+## Running the Project
+
+1. Clone this repository
+2. Run `flutter pub get` to install dependencies
+3. Run `flutter run` to start the application
